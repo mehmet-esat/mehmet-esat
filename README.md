@@ -50,15 +50,15 @@ I hold that work to a high standard. It has to be fast, reliable and a pleasure 
   <tr>
     <td width="33%" align="center">
       <b>Languages</b><br><br>
-      <img src="assets/languages.svg" width="230" alt="TypeScript, JavaScript, C#, Rust, Python">
+      <img src="assets/languages.svg" width="253" alt="TypeScript, JavaScript, C#, Rust, Python">
     </td>
     <td width="33%" align="center">
       <b>Frontend</b><br><br>
-      <img src="assets/frontend.svg" width="230" alt="React, Next.js, Tailwind CSS, HTML, CSS">
+      <img src="assets/frontend.svg" width="253" alt="React, Next.js, Tailwind CSS, HTML, CSS">
     </td>
     <td width="33%" align="center">
       <b>Backend and Tools</b><br><br>
-      <img src="assets/backend.svg" width="230" alt="Node.js, .NET, PostgreSQL, Docker, Git">
+      <img src="assets/backend.svg" width="253" alt="Node.js, .NET, PostgreSQL, Docker, Git">
     </td>
   </tr>
 </table>
