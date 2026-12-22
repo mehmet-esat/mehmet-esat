@@ -1,89 +1,89 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=%3E+Building+The+Future&fontSize=35&fontColor=00F7FF&animation=fadeIn" />
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Be+Your+Own+Hero;Frontend+Developer;Building+Modern+Web+Experiences;Code.+Create.+Repeat." />
-
-</div>
-
----
-
-<h1> About Me </h1>
-<h2>
-Hi, I'm Esat <br>
-Frontend Developer from Turkey 🇹🇷 <br>
-  I'm student in Aydın
-<br>
-  <br>
-I build modern, responsive and scalable web applications.
-</h1>
-
----
-
-## <h1>Code With</h1>
-
-<div align="center" margin right="20px">
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html&theme=dark" width="70" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=css&theme=dark" width="70" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=js&theme=dark" width="70" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="70" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=react&theme=dark" width="70" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="70" />
-
-</div>
-</div>
-
----
-
-</div>
-
----
-
-<div align="center">
-</div>
-<div align="center" width="4000">
-<img width="650" src="https://streak-stats.demolab.com?user=mehmet-esat&theme=tokyonight&hide_border=true" />
-</div>
-<p align="center">
-  <img
-  />
-  <img
-  />
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" 
-    srcset="https://raw.githubusercontent.com/mehmet-esat/mehmet-esat/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" 
-    srcset="https://raw.githubusercontent.com/mehmet-esat/mehmet-esat/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" 
-    src="https://raw.githubusercontent.com/mehmet-esat/mehmet-esat/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+  <img src="assets/name-light.svg" width="100%" alt="The name Mehmet Esat drawn as a row of constellations on a star chart">
 </picture>
 
----
+I am a full stack developer and student in Aydın, Türkiye. I build desktop, web and Android applications, and I like software that opens quickly, stays small and explains what it is doing. Most of my recent work is for Windows, written in Rust, C# and TypeScript, and I use AI coding agents as part of my daily workflow.
 
-<h2 align="center">🌐 Connect With Me</h2>
+## Selected work
 
-<p align="center">
-  </a>
+Each project below is paired with the constellation that suits it.
 
-  <a href="mailto:mehmet.esat114@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+### [Lyra](https://github.com/mehmet-esat/Lyra)
 
-  <a href="https://discord.com/users/1035510465322819594" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lyra-dark.svg">
+  <img src="assets/lyra-light.svg" width="280" align="right" alt="The constellation Lyra, the lyre">
+</picture>
 
-  <a href="https://instagram.com/favela_one" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
-</div>
+A music island for Windows. The song you are playing sits at the top of the screen, synced lyrics can fill the display, and in one of the lyric styles every sung word lights the next star of a constellation.
+
+- Works with Spotify, Apple Music, YouTube in the browser and Windows Media Player, through the media system built into Windows
+- Edge glow that follows the beat, using colours taken from the album cover
+- Runs separately on each monitor and steps aside for games and full-screen video
+- No account, no tracking, no ads
+
+Built with C#, WPF and .NET 10. MIT licensed.
+
+<br clear="both">
+
+### [DiskPilot](https://github.com/mehmet-esat/diskpilot)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pyxis-dark.svg">
+  <img src="assets/pyxis-light.svg" width="280" align="right" alt="The constellation Pyxis, the mariner's compass">
+</picture>
+
+A disk space analyzer and cleaner for Windows. It shows where the space went, explains what each well-known folder is for, and says whether it is safe to remove.
+
+- Scanned a drive holding 1.66 million files in 19.1 seconds, with a peak of 167 MB of memory
+- Finds duplicates by size, then by partial hash, then by full hash
+- Suggests leftovers only when Windows records show that the program is gone
+- Deletes after two confirmations and logs every deletion
+
+Built with Rust, Tauri 2 and React 19. The installer is about 3.6 MB. The interface is in Turkish.
+
+<br clear="both">
+
+### [Platewise](https://github.com/mehmet-esat/platewise)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crater-dark.svg">
+  <img src="assets/crater-light.svg" width="280" align="right" alt="The constellation Crater, the cup">
+</picture>
+
+A nutrition and activity journal that works offline, in the browser and as an Android application. There is no account, and entries stay on the device.
+
+- Food data from USDA FoodData Central and Open Food Facts
+- Barcode lookup, recipes, body measurements and progress charts
+- Daily targets based on the published DRI equations
+- Missing values are shown as missing and are never counted as zero
+
+Built with TypeScript, React 19, Dexie and Capacitor. The interface is in Turkish.
+
+<br clear="both">
+
+## Smaller projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [json-to-typescript-generator](https://github.com/mehmet-esat/json-to-typescript-generator) | Turns any valid JSON value into readable TypeScript declarations as you type | TypeScript |
+| [typing-speed-test](https://github.com/mehmet-esat/typing-speed-test) | Typing practice in Turkish and English, with speed, accuracy and score history | JavaScript |
+| [Bubble-Sort-Game](https://github.com/mehmet-esat/Bubble-Sort-Game) | A colour sorting puzzle for mobile | Unity, C# |
+| [BLOCKCHAIN](https://github.com/mehmet-esat/BLOCKCHAIN) | An educational blockchain written from scratch, with hashing, mining and transaction checks | Python |
+
+## Tools I work with
+
+| Area | Tools |
+| --- | --- |
+| Desktop | Rust, Tauri, C#, .NET, WPF |
+| Web | TypeScript, JavaScript, React, Next.js, Vite, HTML, CSS |
+| Mobile and games | Capacitor, Unity |
+| Scripting | Python, PowerShell |
+| Testing | Vitest, Playwright |
+
+## Contact
+
+The quickest way to reach me is [email](mailto:mehmet.esat114@gmail.com). I am also on [Discord](https://discord.com/users/1035510465322819594) and [Instagram](https://instagram.com/favela_one).
+
+<sub>The star charts on this page are generated by <a href="assets/build.py">a short Python script</a> in this repository.</sub>
