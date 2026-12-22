@@ -7,16 +7,27 @@
 
 <h1>About Me</h1>
 
-Hi, I'm **Esat**, a full stack developer and student from Aydın, Türkiye.
+I'm **Esat**, a full stack developer from Türkiye.
 
-Right now I'm building **Aero**, a web browser for Windows that aims to use as little memory as possible. It runs on the Chromium engine, and I'm writing the interface in Rust.
+I design, build and ship complete products: the interface, the server, the database and the release. Web, desktop or mobile, I choose the right tools and own the work from start to finish.
 
-I care about software that starts quickly, stays out of the way and respects your data.
+I hold that work to a high standard. It has to be fast, reliable and a pleasure to use. If it isn't, it isn't finished.
 
 <h1>Tech I Use</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,html,css,cs,dotnet,rust,python,postgres,docker&theme=dark&perline=7" width="480" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML, CSS, C#, .NET, Rust, Python, PostgreSQL, Docker" />
+  <b>Languages</b><br><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,cs,rust,python&theme=dark&perline=5" width="340" alt="TypeScript, JavaScript, C#, Rust, Python" />
+</p>
+
+<p align="center">
+  <b>Frontend</b><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark&perline=5" width="340" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
+</p>
+
+<p align="center">
+  <b>Backend and Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,dotnet,postgres,docker,git&theme=dark&perline=5" width="340" alt="Node.js, .NET, PostgreSQL, Docker, Git" />
 </p>
 
 <h2 align="center">Connect With Me</h2>
