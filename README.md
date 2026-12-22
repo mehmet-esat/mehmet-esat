@@ -9,7 +9,7 @@
 
 I'm **Esat**, a full stack developer from Türkiye.
 
-I design, build and ship complete products: the interface, the server, the database and the release. Web, desktop or mobile, I choose the right tools and own the work from start to finish.
+I design, build and ship complete products for web, desktop and mobile: the interface, the server, the database and the release.
 
 I hold that work to a high standard. It has to be fast, reliable and a pleasure to use.
 
