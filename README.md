@@ -9,7 +9,7 @@
 
 Hi, I'm **Esat**, a full stack developer and student from Aydın, Türkiye.
 
-I learn by building things I want to use myself. That is how I ended up with [Lyra](https://github.com/mehmet-esat/Lyra), a music island for Windows with synced lyrics, [DiskPilot](https://github.com/mehmet-esat/diskpilot), which shows what fills up a disk, and [Platewise](https://github.com/mehmet-esat/platewise), a food journal that works without an internet connection.
+Right now I'm building **Aero**, a web browser for Windows that aims to use as little memory as possible. It runs on the Chromium engine, and I'm writing the interface in Rust.
 
 I care about software that starts quickly, stays out of the way and respects your data.
 
