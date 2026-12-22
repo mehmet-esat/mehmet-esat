@@ -11,24 +11,57 @@ I'm **Esat**, a full stack developer from Türkiye.
 
 I design, build and ship complete products: the interface, the server, the database and the release. Web, desktop or mobile, I choose the right tools and own the work from start to finish.
 
-I hold that work to a high standard. It has to be fast, reliable and a pleasure to use. If it isn't, it isn't finished.
+I hold that work to a high standard. It has to be fast, reliable and a pleasure to use.
+
+<h1>What I Do</h1>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/globe-dark.png">
+        <img src="assets/globe-light.png" width="190" alt="A globe">
+      </picture>
+      <br><b>Web</b><br>
+      Clear, responsive interfaces, with the APIs and databases behind them.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/computer-dark.png">
+        <img src="assets/computer-light.png" width="190" alt="A desktop computer">
+      </picture>
+      <br><b>Desktop</b><br>
+      Native Windows apps that start quickly and stay light on memory.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/phone-dark.png">
+        <img src="assets/phone-light.png" width="190" alt="A phone">
+      </picture>
+      <br><b>Mobile</b><br>
+      Android apps and games, from the first prototype to the release.
+    </td>
+  </tr>
+</table>
 
 <h1>Tech I Use</h1>
 
-<p align="center">
-  <b>Languages</b><br><br>
-  <img src="assets/languages.svg" width="340" alt="TypeScript, JavaScript, C#, Rust, Python" />
-</p>
-
-<p align="center">
-  <b>Frontend</b><br><br>
-  <img src="assets/frontend.svg" width="340" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
-</p>
-
-<p align="center">
-  <b>Backend and Tools</b><br><br>
-  <img src="assets/backend.svg" width="340" alt="Node.js, .NET, PostgreSQL, Docker, Git" />
-</p>
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <b>Languages</b><br><br>
+      <img src="assets/languages.svg" width="230" alt="TypeScript, JavaScript, C#, Rust, Python">
+    </td>
+    <td width="33%" align="center">
+      <b>Frontend</b><br><br>
+      <img src="assets/frontend.svg" width="230" alt="React, Next.js, Tailwind CSS, HTML, CSS">
+    </td>
+    <td width="33%" align="center">
+      <b>Backend and Tools</b><br><br>
+      <img src="assets/backend.svg" width="230" alt="Node.js, .NET, PostgreSQL, Docker, Git">
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Connect With Me</h2>
 
